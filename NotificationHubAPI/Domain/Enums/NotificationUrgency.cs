@@ -1,4 +1,4 @@
-﻿namespace NotificationHubAPI.Models;
+﻿namespace NotificationHubAPI.Domain.Enums;
 public enum NotificationUrgency
 {
     Low,

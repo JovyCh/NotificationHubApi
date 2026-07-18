@@ -1,6 +1,6 @@
-﻿using NotificationHubAPI.Models;
+﻿using NotificationHubAPI.Domain.Entities;
 
-namespace NotificationHubAPI.Hubs;
+namespace NotificationHubAPI.Application.Interfaces;
 
 public interface INotificationClient
 {

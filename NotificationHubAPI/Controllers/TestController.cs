@@ -1,7 +1,9 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.SignalR;
-using NotificationHubAPI.Hubs;
-using NotificationHubAPI.Models;
+using NotificationHubAPI.Application.Interfaces;
+using NotificationHubAPI.Domain.Enums;
+using NotificationHubAPI.Infrastructure.Hubs;
+using NotificationHubAPI.Domain.Entities;
 
 namespace NotificationHubAPI.Controllers;
 

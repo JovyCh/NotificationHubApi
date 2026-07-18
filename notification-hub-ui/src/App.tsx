@@ -8,7 +8,9 @@ function App() {
 
   useEffect(() => {
     const newConnection = new HubConnectionBuilder()
-      .withUrl('https://localhost:7235/hub/notifications')
+      .withUrl("https://localhost:7235/notificationHub", {
+        accessTokenFactory: () => "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6ImFsaWNlIiwiZXhwIjoxNzg0NDk1MjYwfQ.wMyOdN0JnSskM3hkg8bEsLHeTJc1Fdv-u40VXjCzrok"
+    })
       .withAutomaticReconnect()
       .configureLogging(LogLevel.Information)
       .build();

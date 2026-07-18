@@ -1,4 +1,6 @@
-﻿namespace NotificationHubAPI.Models;
+﻿using NotificationHubAPI.Domain.Enums;
+
+namespace NotificationHubAPI.Domain.Entities;
 public class NotificationPayload
 {
     public string Id { get; set; } = Guid.NewGuid().ToString();
